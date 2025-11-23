@@ -1,0 +1,21 @@
+# Core FastAPI Backend
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv==1.0.0
+pydantic==2.5.3
+
+# LiveKit Core SDK
+livekit==0.11.1
+livekit-api==0.6.1
+
+# LiveKit Agents Framework (v1.3.x)
+livekit-agents==0.9.2
+
+# LiveKit Plugins
+livekit-plugins-openai==0.7.2
+livekit-plugins-silero==0.6.2
+
+# Additional Dependencies (auto-installed but listed for clarity)
+aiohttp==3.9.1
+numpy==1.26.3
+protobuf==4.25.2
